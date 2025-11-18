@@ -1,4 +1,4 @@
-🏐 WhatsApp Vôlei Auto-Inscrição Bot
+# 🏐 WhatsApp Vôlei Auto-Inscrição Bot
 Automatically adds Marcelo WH and Bruno WH to the current volleyball list on WhatsApp
 
 This project contains two automation options:
